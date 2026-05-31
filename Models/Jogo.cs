@@ -16,7 +16,7 @@ namespace CopaApi.Models
         public DateTime DataHora {get;set;}
         public int EstadioId {get;set;}//FK
 
-        public Estadio EstadioIdNagevagacao {get;set;}
+        public Estadio EstadioIdNavegacao {get;set;}
 
         //N:N
         public List<JogoSelecao> JogoSelecoes {get;set;}

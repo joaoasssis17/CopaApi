@@ -348,3 +348,4 @@ D:\Gui_JP\PAM2\CopaApi\obj\Debug\net10.0\refint\CopaHAS.dll
 D:\Gui_JP\PAM2\CopaApi\obj\Debug\net10.0\CopaHAS.pdb
 D:\Gui_JP\PAM2\CopaApi\obj\Debug\net10.0\CopaHAS.genruntimeconfig.cache
 D:\Gui_JP\PAM2\CopaApi\obj\Debug\net10.0\ref\CopaHAS.dll
+D:\Gui_JP\PAM2\CopaApi\obj\Debug\net10.0\CopaHAS.sourcelink.json
